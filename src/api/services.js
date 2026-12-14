@@ -19,3 +19,7 @@ export const productApi = {
   update: (id, b) => request(`/api/product/update/${id}`, { method: "PUT", body: b }),
   remove: (id) => request(`/api/product/delete/${id}`, { method: "DELETE" }),
 };
+
+export const aiApi = {
+  generateText: (b) => request("/api/ai/product-description", { method: "POST", body: b }),
+};

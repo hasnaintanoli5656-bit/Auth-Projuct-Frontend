@@ -117,6 +117,11 @@ a { color: var(--brand); font-weight: 500; }
 .clamp { max-width: 300px; font-size: .88rem; display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
 .row-actions { white-space: nowrap; text-align: right; }
 
+.ai-box { background: var(--brand-soft); border-radius: 10px; padding: 14px; margin-bottom: 16px; display: grid; gap: 8px; }
+.ai-box .field { margin-bottom: 0; }
+.ai-row { display: grid; grid-template-columns: 1fr auto; gap: 10px; align-items: end; }
+.ai-row .field { margin-bottom: 0; }
+
 @media (max-width: 860px) {
   .auth-page { grid-template-columns: 1fr; } .auth-aside { padding: 24px; gap: 20px; } .auth-pitch { font-size: 1.5rem; }
   .shell { grid-template-columns: 1fr; }
